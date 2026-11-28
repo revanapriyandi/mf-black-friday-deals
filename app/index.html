@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shelfmark</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="desk.js"></script>
+</head>
+<body>
+<a class="skip" href="#board">Skip to deals</a>
+<header class="top">
+  <div class="brand">
+    <p class="word">Shelfmark</p>
+    <p class="tag">Black Friday tags, with the usual price still on them.</p>
+  </div>
+  <p class="when" id="when"></p>
+</header>
+<form class="controls" id="filters">
+  <label class="search">Search
+    <input id="q" name="q" type="search" placeholder="AirPods, OLED, Lego…" autocomplete="off">
+  </label>
+  <label>Category
+    <select id="cat" name="cat"><option value="">All categories</option></select>
+  </label>
+  <label>Store
+    <select id="store" name="store"><option value="">All stores</option></select>
+  </label>
+  <label>Discount
+    <select id="off" name="off">
+      <option value="0">Any discount</option>
+      <option value="15">15% or more</option>
+      <option value="25">25% or more</option>
+      <option value="40">40% or more</option>
+      <option value="50">50% or more</option>
+    </select>
+  </label>
+  <label>Sort
+    <select id="sort" name="sort">
+      <option value="best">Best deal</option>
+      <option value="pct">Percent off</option>
+      <option value="save">Dollars saved</option>
+      <option value="price">Lowest price</option>
+      <option value="agree">Stores agreeing</option>
+    </select>
+  </label>
+</form>
+<p class="status" id="status"></p>
+<ul class="legend" id="legend"></ul>
+<main id="board"></main>
+<footer>
+  <p id="source"></p>
+</footer>
+</body>
+</html>
